@@ -93,12 +93,12 @@ def get_price_data(ticker, earnings_timestamp):
 
         if is_after_close(earnings_timestamp):
             # Reaction is next trading day
-            if idx + 2 >= len(hist):
+            if idx + 1 >= len(hist):
                 return None, None, None, None, None
             base_close = hist["Close"].iloc[idx].item()        # earnings day close (pre-news)
             reaction_close = hist["Close"].iloc[idx + 1].item() # next day close (post-news)
             reaction_volume = hist["Volume"].iloc[idx + 1].item()
-            next_open = hist["Open"].iloc[idx + 2].item()       # entry point
+            next_open = hist["Open"].iloc[idx + 2].item() if idx + 2 < len(hist) else None  # entry point
             reaction_date = hist.index[idx + 1].date()
         else:
             # Reaction is same day
@@ -215,9 +215,8 @@ def run_scanner():
             "day90_target": (datetime.today() + timedelta(days=90)).strftime("%Y-%m-%d"),
         }
 
-        append_signal(row)
-
         if is_signal:
+            append_signal(row)
             signals_found += 1
             name = watchlist[watchlist["ticker"] == ticker]["name"].values[0]
             print(f"\n  *** SIGNAL: {ticker} ({name})")
@@ -236,7 +235,7 @@ def run_scanner():
 
     print(f"\nDone. {earnings_found} earnings event(s) found, "
           f"{signals_found} signal(s) triggered. "
-          f"All events logged to {SIGNALS_FILE}.")
+          f"Signals logged to {SIGNALS_FILE}.")
 
 
 if __name__ == "__main__":
