@@ -5,3 +5,4 @@ yfinance
 lxml
 scipy
 statsmodels
+finnhub-python
