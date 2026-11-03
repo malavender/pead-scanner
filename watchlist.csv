@@ -1,0 +1,153 @@
+ticker,name,market_cap,avg_volume,analyst_count,coverage_source
+AAON,"AAON, Inc.",5606022656,1135259,4.0,analyst_count+volume
+AFG,"American Financial Group, Inc.",12866923520,374404,6.0,analyst_count+volume
+AIT,Applied Industrial Technologies,10899722240,283798,6.0,analyst_count+volume
+AM,Antero Midstream Corporation,9857860608,2579253,7.0,analyst_count+volume
+AMG,"Affiliated Managers Group, Inc.",9578260480,275150,7.0,analyst_count+volume
+AMKR,"Amkor Technology, Inc.",9159064576,4521648,10.0,analyst_count+volume
+APPF,"AppFolio, Inc.",7972585984,371629,8.0,analyst_count+volume
+ARW,"Arrow Electronics, Inc.",10344492032,540073,4.0,analyst_count+volume
+ASB,Associated Banc-Corp,5781020160,1932059,10.0,analyst_count+volume
+ATR,"AptarGroup, Inc.",9119138816,456634,8.0,analyst_count+volume
+AVNT,Avient Corporation,3985214720,814568,8.0,analyst_count+volume
+AVT,"Avnet, Inc.",7091761152,1306346,4.0,analyst_count+volume
+AYI,Acuity Inc.,9868253184,309759,6.0,analyst_count+volume
+BCO,Brinks Company (The),4421706752,455239,3.0,analyst_count+volume
+BDC,Belden Inc,4200906752,394587,5.0,analyst_count+volume
+BHF,"Brighthouse Financial, Inc.",2504628480,977828,6.0,analyst_count+volume
+BIO,"Bio-Rad Laboratories, Inc.",9799026688,255337,3.0,analyst_count+volume
+BKH,Black Hills Corporation,6291646976,1077973,7.0,analyst_count+volume
+CAR,"Avis Budget Group, Inc.",3939527680,386615,7.0,analyst_count+volume
+CBSH,"Commerce Bancshares, Inc.",7926013952,949259,9.0,analyst_count+volume
+CBT,Cabot Corporation,3908773632,412628,6.0,analyst_count+volume
+CDP,COPT Defense Properties,3846035968,835376,8.0,analyst_count+volume
+CHE,Chemed Corp,7026628608,153690,5.0,analyst_count+volume
+CNO,"CNO Financial Group, Inc.",5363855360,934753,4.0,analyst_count+volume
+COKE,"Coca-Cola Consolidated, Inc.",13943888896,507889,,volume
+COLM,Columbia Sportswear Company,3640859904,711860,5.0,analyst_count+volume
+CORT,Corcept Therapeutics Incorporat,8697596928,1169364,5.0,analyst_count+volume
+CR,Crane Company,11800278016,398367,10.0,analyst_count+volume
+CRS,Carpenter Technology Corporatio,14414370816,863204,7.0,analyst_count+volume
+CRUS,"Cirrus Logic, Inc.",5587105792,838454,3.0,analyst_count+volume
+CXT,"Crane NXT, Co.",3489366272,565253,7.0,analyst_count+volume
+DBX,"Dropbox, Inc.",7749655040,3950095,6.0,analyst_count+volume
+DCI,"Donaldson Company, Inc.",9882967040,628306,5.0,analyst_count+volume
+DLB,Dolby Laboratories,5927361024,848743,3.0,analyst_count+volume
+EEFT,"Euronet Worldwide, Inc.",2519048448,733706,7.0,analyst_count+volume
+ENS,EnerSys,5769714176,538068,4.0,analyst_count+volume
+ENSG,"The Ensign Group, Inc.",10446479360,348487,5.0,analyst_count+volume
+ESNT,Essent Group Ltd.,6133171712,744923,8.0,analyst_count+volume
+EVR,Evercore Inc.,11662705664,548240,10.0,analyst_count+volume
+EXLS,"ExlService Holdings, Inc.",6413044736,2203103,8.0,analyst_count+volume
+EXP,Eagle Materials Inc,5997639680,409042,10.0,analyst_count+volume
+EXPO,"Exponent, Inc.",4116540160,506103,3.0,analyst_count+volume
+FAF,First American Corporation (New,6754936320,899284,5.0,analyst_count+volume
+FCFS,"FirstCash Holdings, Inc.",8307771392,457642,4.0,analyst_count+volume
+FCN,"FTI Consulting, Inc.",5226535936,440773,2.0,analyst_count+volume
+FFIN,"First Financial Bankshares, Inc",4508409856,853709,7.0,analyst_count+volume
+FHI,"Federated Hermes, Inc.",4625103360,690314,7.0,analyst_count+volume
+FLR,Fluor Corporation,6202910720,2468853,8.0,analyst_count+volume
+FLS,Flowserve Corporation,10177457152,1615660,10.0,analyst_count+volume
+FN,Fabrinet,11277232128,921620,9.0,analyst_count+volume
+FNB,F.N.B. Corporation,6509338112,4617712,9.0,analyst_count+volume
+FNF,"Fidelity National Financial, In",11312373760,2318959,4.0,analyst_count+volume
+FORM,"FormFactor, Inc.",6805451264,1504268,9.0,analyst_count+volume
+GATX,GATX Corporation,6584782336,218443,4.0,analyst_count+volume
+GBCI,"Glacier Bancorp, Inc.",6504894464,1079353,6.0,analyst_count+volume
+GEF,Greif Inc.,4708164608,339865,5.0,analyst_count+volume
+GGG,Graco Inc.,11065884672,1976059,7.0,analyst_count+volume
+GNTX,Gentex Corporation,4378289664,2561812,9.0,analyst_count+volume
+HAE,Haemonetics Corporation,5466015744,725648,10.0,analyst_count+volume
+HALO,"Halozyme Therapeutics, Inc.",14635567104,2290334,9.0,analyst_count+volume
+HGV,Hilton Grand Vacations Inc.,3108731904,1087028,10.0,analyst_count+volume
+HLI,"Houlihan Lokey, Inc.",10165322752,810596,9.0,analyst_count+volume
+HLNE,Hamilton Lane Incorporated,5887218176,635498,8.0,analyst_count+volume
+HOG,"Harley-Davidson, Inc.",3441677568,1963945,10.0,analyst_count+volume
+HOMB,"Home BancShares, Inc.",6059968000,1535621,8.0,analyst_count+volume
+HRB,"H&R Block, Inc.",6400262656,2086509,3.0,analyst_count+volume
+HWC,Hancock Whitney Corporation,5892383232,780964,10.0,analyst_count+volume
+IBOC,International Bancshares Corpor,4284373248,330189,1.0,analyst_count+volume
+IDA,"IDACORP, Inc.",8657033216,559992,9.0,analyst_count+volume
+IDCC,"InterDigital, Inc.",8136737280,197495,3.0,analyst_count+volume
+IESC,"IES Holdings, Inc.",8314311168,326140,1.0,analyst_count+volume
+INGR,Ingredion Incorporated,6238919680,658103,6.0,analyst_count+volume
+IPGP,IPG Photonics Corporation,3094564096,462471,7.0,analyst_count+volume
+JEF,Jefferies Financial Group Inc.,11086153728,2209007,6.0,analyst_count+volume
+KBR,"KBR, Inc.",5005265408,1459648,7.0,analyst_count+volume
+KD,"Kyndryl Holdings, Inc.",2955793664,4054346,5.0,analyst_count+volume
+KEX,Kirby Corporation,7425792000,497545,7.0,analyst_count+volume
+KNF,Knife Riv Holding Co.,3276400128,933901,10.0,analyst_count+volume
+KNSL,"Kinsale Capital Group, Inc.",8544999424,223095,9.0,analyst_count+volume
+KRG,Kite Realty Group Trust,5351761408,2244092,10.0,analyst_count+volume
+KRYS,"Krystal Biotech, Inc.",8758295552,272353,9.0,analyst_count+volume
+LFUS,"Littelfuse, Inc.",10022716416,225475,4.0,analyst_count+volume
+LNTH,"Lantheus Holdings, Inc.",6550230528,1365621,8.0,analyst_count+volume
+LOPE,"Grand Canyon Education, Inc.",3900632576,292909,3.0,analyst_count+volume
+MANH,"Manhattan Associates, Inc.",14702432256,763184,10.0,analyst_count+volume
+MIDD,The Middleby Corporation,5583603200,570409,9.0,analyst_count+volume
+MLI,"Mueller Industries, Inc.",12023467008,1558671,2.0,analyst_count+volume
+MMS,"Maximus, Inc.",3484409344,654171,2.0,analyst_count+volume
+MOG-A,Moog Inc.,11295521792,271685,5.0,analyst_count+volume
+MORN,"Morningstar, Inc.",8857912320,285215,3.0,analyst_count+volume
+MSA,MSA Safety Incorporated,7192536064,249795,6.0,analyst_count+volume
+MSM,"MSC Industrial Direct Company, ",6680334336,785979,8.0,analyst_count+volume
+MTG,MGIC Investment Corporation,5936312832,2117481,6.0,analyst_count+volume
+MUSA,Murphy USA Inc.,9285255168,266860,10.0,analyst_count+volume
+MZTI,The Marzetti Company,3027362560,395096,5.0,analyst_count+volume
+NEU,NewMarket Corp,6958658048,124276,,volume
+NFG,National Fuel Gas Company,7572242432,796562,2.0,analyst_count+volume
+NJR,NewJersey Resources Corporation,5467931136,680634,7.0,analyst_count+volume
+NOVT,Novanta Inc.,5530470400,399498,2.0,analyst_count+volume
+NWE,"NorthWestern Energy Group, Inc.",4939268096,485289,7.0,analyst_count+volume
+NXST,"Nexstar Media Group, Inc.",5469705216,346515,8.0,analyst_count+volume
+NYT,New York Times Company (The),11283399680,2565037,9.0,analyst_count+volume
+OGS,"ONE Gas, Inc.",5024730624,565485,9.0,analyst_count+volume
+OLED,Universal Display Corporation,4044938752,770662,9.0,analyst_count+volume
+OPCH,"Option Care Health, Inc.",4746955264,3915268,8.0,analyst_count+volume
+ORI,Old Republic International Corp,9335728128,1491928,2.0,analyst_count+volume
+OZK,Bank OZK,5632336896,1376229,9.0,analyst_count+volume
+PAG,"Penske Automotive Group, Inc.",14002363392,454268,7.0,analyst_count+volume
+PEGA,Pegasystems Inc.,5659485696,2351092,7.0,analyst_count+volume
+POST,"Post Holdings, Inc.",3766658560,891109,6.0,analyst_count+volume
+PPC,Pilgrim's Pride Corporation,6819528192,1392525,7.0,analyst_count+volume
+PRI,"Primerica, Inc.",8725993472,187629,6.0,analyst_count+volume
+R,"Ryder System, Inc.",10914500608,295665,9.0,analyst_count+volume
+RBC,RBC Bearings Incorporated,14977656832,288356,9.0,analyst_count+volume
+RLI,RLI Corp.,6170816512,757385,4.0,analyst_count+volume
+RMBS,"Rambus, Inc.",8997134336,2167093,7.0,analyst_count+volume
+RRX,Regal Rexnord Corporation,10716628992,1232187,10.0,analyst_count+volume
+RYN,Rayonier Inc. REIT,6035863040,3631871,6.0,analyst_count+volume
+SAIC,Science Applications Internatio,6406567424,446651,9.0,analyst_count+volume
+SANM,Sanmina Corporation,8531626496,653328,4.0,analyst_count+volume
+SCI,Service Corporation Internation,10554564608,982367,6.0,analyst_count+volume
+SEIC,SEI Investments Company,12557268992,759151,8.0,analyst_count+volume
+SF,Stifel Financial Corporation,10304688128,1240643,8.0,analyst_count+volume
+SHC,Sotera Health Company,5062548480,2276260,9.0,analyst_count+volume
+SIGI,"Selective Insurance Group, Inc.",6005296128,465731,7.0,analyst_count+volume
+SLAB,"Silicon Laboratories, Inc.",7410757632,289251,7.0,analyst_count+volume
+SLM,SLM Corporation,3361439744,2656982,9.0,analyst_count+volume
+SMG,Scotts Miracle-Gro Company (The,3791886080,1009221,6.0,analyst_count+volume
+SOLS,Solstice Advanced Materials Inc,9360875520,2404917,10.0,analyst_count+volume
+SON,Sonoco Products Company,4964550656,1133654,8.0,analyst_count+volume
+SR,Spire Inc.,5253355520,505087,10.0,analyst_count+volume
+SSD,"Simpson Manufacturing Company, ",8219067392,291342,5.0,analyst_count+volume
+ST,Sensata Technologies Holding pl,6001537536,1366501,10.0,analyst_count+volume
+STRL,"Sterling Infrastructure, Inc.",10232076288,667601,7.0,analyst_count+volume
+SWX,"Southwest Gas Holdings, Inc.",6790350336,627162,9.0,analyst_count+volume
+SYNA,Synaptics Incorporated,4661340160,908948,9.0,analyst_count+volume
+THG,Hanover Insurance Group Inc,8538349568,284882,8.0,analyst_count+volume
+THO,"Thor Industries, Inc.",4102825472,766620,10.0,analyst_count+volume
+TTC,Toro Company (The),10303161344,734415,5.0,analyst_count+volume
+TTEK,"Tetra Tech, Inc.",10131678208,2241068,6.0,analyst_count+volume
+TTMI,"TTM Technologies, Inc.",8069657600,3149114,5.0,analyst_count+volume
+TXNM,"TXNM Energy, Inc.",6464381952,1297817,5.0,analyst_count+volume
+UBSI,"United Bankshares, Inc.",6716642304,919437,6.0,analyst_count+volume
+UFPI,"UFP Industries, Inc.",4586126336,445370,5.0,analyst_count+volume
+UGI,UGI Corporation,8307389952,1973271,4.0,analyst_count+volume
+VAL,Valaris Limited,6575563264,1046943,7.0,analyst_count+volume
+VICR,Vicor Corporation,8074620416,927754,4.0,analyst_count+volume
+VMI,"Valmont Industries, Inc.",8166620672,184346,4.0,analyst_count+volume
+VNT,Vontier Corporation,4979416064,1375620,10.0,analyst_count+volume
+WSO,"Watsco, Inc.",13188099072,550723,10.0,analyst_count+volume
+WTRG,"Essential Utilities, Inc.",12611120128,2289835,5.0,analyst_count+volume
+WTS,"Watts Water Technologies, Inc.",11859662848,216635,7.0,analyst_count+volume
